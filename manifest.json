@@ -1,0 +1,15 @@
+{
+  "name": "Hide Clutter",
+  "description": "Hide join, boost and other system messages, blocked users' messages, typing indicators and the (edited) tag.",
+  "authors": [
+    {
+      "name": "SD-V2",
+      "id": "0"
+    }
+  ],
+  "main": "index.js",
+  "hash": "862bcc593a46fe04c3223d179f1b629c842e29c568c647232d8eac388384e456",
+  "vendetta": {
+    "icon": "ic_eye_hide"
+  }
+}
