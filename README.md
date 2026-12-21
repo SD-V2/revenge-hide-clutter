@@ -20,3 +20,15 @@ It works by dropping or changing Discord's internal events before they reach the
 2. In Discord: Settings → Revenge → Plugins → **+**, and paste the folder's URL (ending in `/`).
 
 After editing `index.js`, run `node build.js` so the hash in `manifest.json` changes and Revenge downloads the update.
+
+## Theme: Cyberpunk Neon
+
+`themes/cyberpunk-neon.json` is a Revenge theme: a near-black purple background with hot pink and cyan accents. It looks the same in Discord's dark and light modes.
+
+Install: Discord → Settings → Revenge → Themes → **+**, and paste:
+
+```
+https://raw.githubusercontent.com/SD-V2/revenge-hide-clutter/main/themes/cyberpunk-neon.json
+```
+
+Then select it and restart Discord if some colors don't change.
