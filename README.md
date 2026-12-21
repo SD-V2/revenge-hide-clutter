@@ -23,7 +23,9 @@ After editing `index.js`, run `node build.js` so the hash in `manifest.json` cha
 
 ## Theme: Cyberpunk Neon
 
-`themes/cyberpunk-neon.json` is a Revenge theme: a near-black purple background with hot pink and cyan accents. It looks the same in Discord's dark and light modes.
+`themes/cyberpunk-neon.json` is a Revenge theme: a synthwave wallpaper (neon sun and grid) behind the chat, plus near-black purple colors with hot pink and cyan accents.
+
+Note: on some Discord versions Revenge only applies a theme's wallpaper, not its colors. The wallpaper still works there.
 
 Install: Discord → Settings → Revenge → Themes → **+**, and paste:
 

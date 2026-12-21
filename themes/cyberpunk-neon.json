@@ -314,5 +314,10 @@
     "YELLOW_500": "#e0d020",
     "BLUE_345": "#05d9e8",
     "TEAL_400": "#05d9e8"
+  },
+  "background": {
+    "url": "https://raw.githubusercontent.com/SD-V2/revenge-hide-clutter/main/themes/assets/cyberpunk-neon-wallpaper.jpg",
+    "blur": 0,
+    "alpha": 1
   }
 }
