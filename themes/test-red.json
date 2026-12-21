@@ -1,0 +1,98 @@
+{
+  "spec": 2,
+  "name": "Test Red",
+  "description": "Diagnostic: every background bright red.",
+  "authors": [
+    {
+      "name": "SD-V2",
+      "id": "0"
+    }
+  ],
+  "semanticColors": {
+    "BACKGROUND_PRIMARY": [
+      "#ff0000",
+      "#ff0000"
+    ],
+    "BACKGROUND_SECONDARY": [
+      "#ff0000",
+      "#ff0000"
+    ],
+    "BACKGROUND_SECONDARY_ALT": [
+      "#ff0000",
+      "#ff0000"
+    ],
+    "BACKGROUND_TERTIARY": [
+      "#ff0000",
+      "#ff0000"
+    ],
+    "BACKGROUND_FLOATING": [
+      "#ff0000",
+      "#ff0000"
+    ],
+    "BACKGROUND_MOBILE_PRIMARY": [
+      "#ff0000",
+      "#ff0000"
+    ],
+    "BACKGROUND_MOBILE_SECONDARY": [
+      "#ff0000",
+      "#ff0000"
+    ],
+    "BG_BASE_PRIMARY": [
+      "#ff0000",
+      "#ff0000"
+    ],
+    "BG_BASE_SECONDARY": [
+      "#ff0000",
+      "#ff0000"
+    ],
+    "BG_BASE_TERTIARY": [
+      "#ff0000",
+      "#ff0000"
+    ],
+    "BG_SURFACE_RAISED": [
+      "#ff0000",
+      "#ff0000"
+    ],
+    "BG_SURFACE_OVERLAY": [
+      "#ff0000",
+      "#ff0000"
+    ],
+    "CHAT_BACKGROUND": [
+      "#ff0000",
+      "#ff0000"
+    ],
+    "HOME_BACKGROUND": [
+      "#ff0000",
+      "#ff0000"
+    ]
+  },
+  "rawColors": {
+    "PRIMARY_100": "#ff0000",
+    "PRIMARY_130": "#ff0000",
+    "PRIMARY_160": "#ff0000",
+    "PRIMARY_200": "#ff0000",
+    "PRIMARY_230": "#ff0000",
+    "PRIMARY_260": "#ff0000",
+    "PRIMARY_300": "#ff0000",
+    "PRIMARY_330": "#ff0000",
+    "PRIMARY_345": "#ff0000",
+    "PRIMARY_360": "#ff0000",
+    "PRIMARY_400": "#ff0000",
+    "PRIMARY_430": "#ff0000",
+    "PRIMARY_460": "#ff0000",
+    "PRIMARY_500": "#ff0000",
+    "PRIMARY_530": "#ff0000",
+    "PRIMARY_560": "#ff0000",
+    "PRIMARY_600": "#ff0000",
+    "PRIMARY_630": "#ff0000",
+    "PRIMARY_645": "#ff0000",
+    "PRIMARY_660": "#ff0000",
+    "PRIMARY_700": "#ff0000",
+    "PRIMARY_730": "#ff0000",
+    "PRIMARY_760": "#ff0000",
+    "PRIMARY_800": "#ff0000",
+    "PRIMARY_830": "#ff0000",
+    "PRIMARY_860": "#ff0000",
+    "PRIMARY_900": "#ff0000"
+  }
+}
