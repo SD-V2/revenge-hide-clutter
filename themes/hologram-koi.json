@@ -1,7 +1,7 @@
 {
   "spec": 2,
   "name": "Hologram Koi",
-  "description": "Two hologram koi swimming a tall loop above a projector ring. Animated, black with acid yellow and cyan.",
+  "description": "Two hologram koi gliding a slow, tall loop. Animated, black with acid yellow and cyan.",
   "authors": [
     {
       "name": "SD-V2",
@@ -488,7 +488,7 @@
     "TEAL_400": "#3df2e0"
   },
   "background": {
-    "url": "https://raw.githubusercontent.com/SD-V2/revenge-hide-clutter/main/themes/assets/hologram-koi-v4.gif",
+    "url": "https://raw.githubusercontent.com/SD-V2/revenge-hide-clutter/main/themes/assets/hologram-koi-v5.gif",
     "blur": 0,
     "alpha": 1
   }
