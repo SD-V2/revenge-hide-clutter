@@ -34,3 +34,17 @@ https://raw.githubusercontent.com/SD-V2/revenge-hide-clutter/main/themes/cyberpu
 ```
 
 Then select it and restart Discord if some colors don't change.
+
+### Animated version
+
+`themes/cyberpunk-neon-animated.json` is the same theme with a moving GIF background. Install it the same way:
+
+```
+https://raw.githubusercontent.com/SD-V2/revenge-hide-clutter/main/themes/cyberpunk-neon-animated.json
+```
+
+If the background shows but doesn't move, your Discord build doesn't play animated wallpapers; use the still version.
+
+### Valenced
+
+Both themes also work in Valenced through the official **Legacy Themes** plugin: open it, paste a theme address, and tap **Import theme**.

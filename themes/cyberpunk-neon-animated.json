@@ -1,0 +1,323 @@
+{
+  "spec": 2,
+  "name": "Cyberpunk Neon (Animated)",
+  "description": "Cyberpunk Neon with a moving background: the neon grid flows toward you and the sun stripes slide.",
+  "authors": [
+    {
+      "name": "SD-V2",
+      "id": "0"
+    }
+  ],
+  "semanticColors": {
+    "BACKGROUND_PRIMARY": [
+      "#14111f",
+      "#14111f"
+    ],
+    "BACKGROUND_SECONDARY": [
+      "#100d19",
+      "#100d19"
+    ],
+    "BACKGROUND_SECONDARY_ALT": [
+      "#0d0b15",
+      "#0d0b15"
+    ],
+    "BACKGROUND_TERTIARY": [
+      "#0a0812",
+      "#0a0812"
+    ],
+    "BACKGROUND_FLOATING": [
+      "#0d0b15",
+      "#0d0b15"
+    ],
+    "BACKGROUND_NESTED_FLOATING": [
+      "#100d19",
+      "#100d19"
+    ],
+    "BACKGROUND_MOBILE_PRIMARY": [
+      "#14111f",
+      "#14111f"
+    ],
+    "BACKGROUND_MOBILE_SECONDARY": [
+      "#100d19",
+      "#100d19"
+    ],
+    "BG_BASE_PRIMARY": [
+      "#14111f",
+      "#14111f"
+    ],
+    "BG_BASE_SECONDARY": [
+      "#100d19",
+      "#100d19"
+    ],
+    "BG_BASE_TERTIARY": [
+      "#0d0b15",
+      "#0d0b15"
+    ],
+    "BG_SURFACE_OVERLAY": [
+      "#0d0b15",
+      "#0d0b15"
+    ],
+    "BG_SURFACE_RAISED": [
+      "#100d19",
+      "#100d19"
+    ],
+    "BG_BACKDROP": [
+      "#040308cc",
+      "#040308cc"
+    ],
+    "HOME_BACKGROUND": [
+      "#0a0812",
+      "#0a0812"
+    ],
+    "CARD_PRIMARY_BG": [
+      "#100d19",
+      "#100d19"
+    ],
+    "CARD_SECONDARY_BG": [
+      "#0d0b15",
+      "#0d0b15"
+    ],
+    "CHAT_BACKGROUND": [
+      "#14111f",
+      "#14111f"
+    ],
+    "CHANNELTEXTAREA_BACKGROUND": [
+      "#1d1830",
+      "#1d1830"
+    ],
+    "INPUT_BACKGROUND": [
+      "#1d1830",
+      "#1d1830"
+    ],
+    "BACKGROUND_MODIFIER_ACCENT": [
+      "#2a2540",
+      "#2a2540"
+    ],
+    "BACKGROUND_MODIFIER_SELECTED": [
+      "#2a2540",
+      "#2a2540"
+    ],
+    "BACKGROUND_MODIFIER_HOVER": [
+      "#2a254080",
+      "#2a254080"
+    ],
+    "BACKGROUND_MODIFIER_ACTIVE": [
+      "#2a2540",
+      "#2a2540"
+    ],
+    "BG_MOD_FAINT": [
+      "#2a254066",
+      "#2a254066"
+    ],
+    "BG_MOD_SUBTLE": [
+      "#2a2540aa",
+      "#2a2540aa"
+    ],
+    "BG_MOD_STRONG": [
+      "#2a2540",
+      "#2a2540"
+    ],
+    "BACKGROUND_MENTIONED": [
+      "#ff2a6d24",
+      "#ff2a6d24"
+    ],
+    "BACKGROUND_MENTIONED_HOVER": [
+      "#ff2a6d33",
+      "#ff2a6d33"
+    ],
+    "BACKGROUND_MESSAGE_HIGHLIGHT": [
+      "#05d9e81f",
+      "#05d9e81f"
+    ],
+    "TEXT_NORMAL": [
+      "#e6e1ff",
+      "#e6e1ff"
+    ],
+    "TEXT_MUTED": [
+      "#8a82ad",
+      "#8a82ad"
+    ],
+    "TEXT_LINK": [
+      "#05d9e8",
+      "#05d9e8"
+    ],
+    "TEXT_BRAND": [
+      "#ff2a6d",
+      "#ff2a6d"
+    ],
+    "TEXT_POSITIVE": [
+      "#3dffa2",
+      "#3dffa2"
+    ],
+    "TEXT_DANGER": [
+      "#ff3864",
+      "#ff3864"
+    ],
+    "TEXT_WARNING": [
+      "#f9f871",
+      "#f9f871"
+    ],
+    "HEADER_PRIMARY": [
+      "#f7f3ff",
+      "#f7f3ff"
+    ],
+    "HEADER_SECONDARY": [
+      "#b8b0d9",
+      "#b8b0d9"
+    ],
+    "MENTION_FOREGROUND": [
+      "#05d9e8",
+      "#05d9e8"
+    ],
+    "MENTION_BACKGROUND": [
+      "#05d9e82e",
+      "#05d9e82e"
+    ],
+    "INTERACTIVE_NORMAL": [
+      "#b8b0d9",
+      "#b8b0d9"
+    ],
+    "INTERACTIVE_HOVER": [
+      "#05d9e8",
+      "#05d9e8"
+    ],
+    "INTERACTIVE_ACTIVE": [
+      "#05d9e8",
+      "#05d9e8"
+    ],
+    "INTERACTIVE_MUTED": [
+      "#4e4870",
+      "#4e4870"
+    ],
+    "CHANNELS_DEFAULT": [
+      "#8a82ad",
+      "#8a82ad"
+    ],
+    "CHANNEL_ICON": [
+      "#8a82ad",
+      "#8a82ad"
+    ],
+    "BACKGROUND_ACCENT": [
+      "#ff2a6d",
+      "#ff2a6d"
+    ],
+    "CONTROL_BRAND_FOREGROUND": [
+      "#ff2a6d",
+      "#ff2a6d"
+    ],
+    "CONTROL_BRAND_FOREGROUND_NEW": [
+      "#ff2a6d",
+      "#ff2a6d"
+    ],
+    "BUTTON_OUTLINE_BRAND_BORDER": [
+      "#ff2a6d",
+      "#ff2a6d"
+    ],
+    "BUTTON_OUTLINE_BRAND_TEXT": [
+      "#ff2a6d",
+      "#ff2a6d"
+    ],
+    "SCROLLBAR_THIN_THUMB": [
+      "#ff2a6d",
+      "#ff2a6d"
+    ],
+    "SCROLLBAR_AUTO_THUMB": [
+      "#ff2a6d",
+      "#ff2a6d"
+    ],
+    "STATUS_POSITIVE": [
+      "#3dffa2",
+      "#3dffa2"
+    ],
+    "STATUS_DANGER": [
+      "#ff3864",
+      "#ff3864"
+    ],
+    "STATUS_WARNING": [
+      "#f9f871",
+      "#f9f871"
+    ],
+    "BORDER_FAINT": [
+      "#2a2540",
+      "#2a2540"
+    ],
+    "BORDER_SUBTLE": [
+      "#3a3358",
+      "#3a3358"
+    ],
+    "BORDER_STRONG": [
+      "#ff2a6d",
+      "#ff2a6d"
+    ]
+  },
+  "rawColors": {
+    "PRIMARY_100": "#f2ecff",
+    "PRIMARY_130": "#e9e3f9",
+    "PRIMARY_160": "#e1daf4",
+    "PRIMARY_200": "#d5ceec",
+    "PRIMARY_230": "#ccc5e6",
+    "PRIMARY_260": "#c4bce1",
+    "PRIMARY_300": "#b8b0d9",
+    "PRIMARY_330": "#aaa2cc",
+    "PRIMARY_345": "#a39bc5",
+    "PRIMARY_360": "#9c94bf",
+    "PRIMARY_400": "#8a82ad",
+    "PRIMARY_430": "#78719b",
+    "PRIMARY_460": "#665f88",
+    "PRIMARY_500": "#4e4870",
+    "PRIMARY_530": "#3c3758",
+    "PRIMARY_560": "#2a2540",
+    "PRIMARY_600": "#14111f",
+    "PRIMARY_630": "#100d19",
+    "PRIMARY_645": "#0f0c17",
+    "PRIMARY_660": "#0d0b15",
+    "PRIMARY_700": "#0a0812",
+    "PRIMARY_730": "#090710",
+    "PRIMARY_760": "#08070e",
+    "PRIMARY_800": "#07060c",
+    "PRIMARY_830": "#06050b",
+    "PRIMARY_860": "#05040a",
+    "PRIMARY_900": "#040308",
+    "BRAND_100": "#ffe3ec",
+    "BRAND_130": "#ffd6e3",
+    "BRAND_160": "#ffcadb",
+    "BRAND_200": "#ffb9d0",
+    "BRAND_230": "#ffacc7",
+    "BRAND_260": "#ffa0be",
+    "BRAND_300": "#ff8fb3",
+    "BRAND_330": "#ff80a9",
+    "BRAND_345": "#ff78a3",
+    "BRAND_360": "#ff719e",
+    "BRAND_400": "#ff5d90",
+    "BRAND_430": "#ff4d86",
+    "BRAND_460": "#ff3e7b",
+    "BRAND_500": "#ff2a6d",
+    "BRAND_530": "#f12666",
+    "BRAND_560": "#e3235f",
+    "BRAND_600": "#d11e56",
+    "BRAND_630": "#c31a4f",
+    "BRAND_660": "#b51748",
+    "BRAND_700": "#a3123f",
+    "BRAND_730": "#941039",
+    "BRAND_760": "#840e33",
+    "BRAND_800": "#700c2b",
+    "BRAND_830": "#610a25",
+    "BRAND_860": "#51081f",
+    "BRAND_900": "#3d0517",
+    "BLACK": "#040308",
+    "WHITE": "#f7f3ff",
+    "GREEN_360": "#3dffa2",
+    "GREEN_500": "#16d982",
+    "RED_400": "#ff3864",
+    "RED_500": "#e8174f",
+    "YELLOW_300": "#f9f871",
+    "YELLOW_500": "#e0d020",
+    "BLUE_345": "#05d9e8",
+    "TEAL_400": "#05d9e8"
+  },
+  "background": {
+    "url": "https://raw.githubusercontent.com/SD-V2/revenge-hide-clutter/main/themes/assets/cyberpunk-neon-animated.gif",
+    "blur": 0,
+    "alpha": 1
+  }
+}
