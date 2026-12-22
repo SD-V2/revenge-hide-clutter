@@ -1,0 +1,323 @@
+{
+  "spec": 2,
+  "name": "Hologram Koi",
+  "description": "Two hologram koi swimming loops above a projector ring. Animated, black with acid yellow and cyan.",
+  "authors": [
+    {
+      "name": "SD-V2",
+      "id": "0"
+    }
+  ],
+  "semanticColors": {
+    "BACKGROUND_PRIMARY": [
+      "#0b0b0b",
+      "#0b0b0b"
+    ],
+    "BACKGROUND_SECONDARY": [
+      "#080808",
+      "#080808"
+    ],
+    "BACKGROUND_SECONDARY_ALT": [
+      "#060606",
+      "#060606"
+    ],
+    "BACKGROUND_TERTIARY": [
+      "#050505",
+      "#050505"
+    ],
+    "BACKGROUND_FLOATING": [
+      "#060606",
+      "#060606"
+    ],
+    "BACKGROUND_NESTED_FLOATING": [
+      "#080808",
+      "#080808"
+    ],
+    "BACKGROUND_MOBILE_PRIMARY": [
+      "#0b0b0b",
+      "#0b0b0b"
+    ],
+    "BACKGROUND_MOBILE_SECONDARY": [
+      "#080808",
+      "#080808"
+    ],
+    "BG_BASE_PRIMARY": [
+      "#0b0b0b",
+      "#0b0b0b"
+    ],
+    "BG_BASE_SECONDARY": [
+      "#080808",
+      "#080808"
+    ],
+    "BG_BASE_TERTIARY": [
+      "#060606",
+      "#060606"
+    ],
+    "BG_SURFACE_OVERLAY": [
+      "#060606",
+      "#060606"
+    ],
+    "BG_SURFACE_RAISED": [
+      "#080808",
+      "#080808"
+    ],
+    "BG_BACKDROP": [
+      "#050505cc",
+      "#050505cc"
+    ],
+    "HOME_BACKGROUND": [
+      "#050505",
+      "#050505"
+    ],
+    "CARD_PRIMARY_BG": [
+      "#080808",
+      "#080808"
+    ],
+    "CARD_SECONDARY_BG": [
+      "#060606",
+      "#060606"
+    ],
+    "CHAT_BACKGROUND": [
+      "#0b0b0b",
+      "#0b0b0b"
+    ],
+    "CHANNELTEXTAREA_BACKGROUND": [
+      "#141414",
+      "#141414"
+    ],
+    "INPUT_BACKGROUND": [
+      "#141414",
+      "#141414"
+    ],
+    "BACKGROUND_MODIFIER_ACCENT": [
+      "#222222",
+      "#222222"
+    ],
+    "BACKGROUND_MODIFIER_SELECTED": [
+      "#222222",
+      "#222222"
+    ],
+    "BACKGROUND_MODIFIER_HOVER": [
+      "#22222280",
+      "#22222280"
+    ],
+    "BACKGROUND_MODIFIER_ACTIVE": [
+      "#222222",
+      "#222222"
+    ],
+    "BG_MOD_FAINT": [
+      "#22222266",
+      "#22222266"
+    ],
+    "BG_MOD_SUBTLE": [
+      "#222222aa",
+      "#222222aa"
+    ],
+    "BG_MOD_STRONG": [
+      "#222222",
+      "#222222"
+    ],
+    "BACKGROUND_MENTIONED": [
+      "#fcee0a1f",
+      "#fcee0a1f"
+    ],
+    "BACKGROUND_MENTIONED_HOVER": [
+      "#fcee0a2e",
+      "#fcee0a2e"
+    ],
+    "BACKGROUND_MESSAGE_HIGHLIGHT": [
+      "#3df2e01f",
+      "#3df2e01f"
+    ],
+    "TEXT_NORMAL": [
+      "#ecece4",
+      "#ecece4"
+    ],
+    "TEXT_MUTED": [
+      "#8a8a80",
+      "#8a8a80"
+    ],
+    "TEXT_LINK": [
+      "#3df2e0",
+      "#3df2e0"
+    ],
+    "TEXT_BRAND": [
+      "#fcee0a",
+      "#fcee0a"
+    ],
+    "TEXT_POSITIVE": [
+      "#3dffa2",
+      "#3dffa2"
+    ],
+    "TEXT_DANGER": [
+      "#ff3b3b",
+      "#ff3b3b"
+    ],
+    "TEXT_WARNING": [
+      "#f9f871",
+      "#f9f871"
+    ],
+    "HEADER_PRIMARY": [
+      "#ffffff",
+      "#ffffff"
+    ],
+    "HEADER_SECONDARY": [
+      "#b9b9ad",
+      "#b9b9ad"
+    ],
+    "MENTION_FOREGROUND": [
+      "#3df2e0",
+      "#3df2e0"
+    ],
+    "MENTION_BACKGROUND": [
+      "#3df2e02e",
+      "#3df2e02e"
+    ],
+    "INTERACTIVE_NORMAL": [
+      "#b9b9ad",
+      "#b9b9ad"
+    ],
+    "INTERACTIVE_HOVER": [
+      "#3df2e0",
+      "#3df2e0"
+    ],
+    "INTERACTIVE_ACTIVE": [
+      "#3df2e0",
+      "#3df2e0"
+    ],
+    "INTERACTIVE_MUTED": [
+      "#4a4a44",
+      "#4a4a44"
+    ],
+    "CHANNELS_DEFAULT": [
+      "#8a8a80",
+      "#8a8a80"
+    ],
+    "CHANNEL_ICON": [
+      "#8a8a80",
+      "#8a8a80"
+    ],
+    "BACKGROUND_ACCENT": [
+      "#fcee0a",
+      "#fcee0a"
+    ],
+    "CONTROL_BRAND_FOREGROUND": [
+      "#fcee0a",
+      "#fcee0a"
+    ],
+    "CONTROL_BRAND_FOREGROUND_NEW": [
+      "#fcee0a",
+      "#fcee0a"
+    ],
+    "BUTTON_OUTLINE_BRAND_BORDER": [
+      "#fcee0a",
+      "#fcee0a"
+    ],
+    "BUTTON_OUTLINE_BRAND_TEXT": [
+      "#fcee0a",
+      "#fcee0a"
+    ],
+    "SCROLLBAR_THIN_THUMB": [
+      "#fcee0a",
+      "#fcee0a"
+    ],
+    "SCROLLBAR_AUTO_THUMB": [
+      "#fcee0a",
+      "#fcee0a"
+    ],
+    "STATUS_POSITIVE": [
+      "#3dffa2",
+      "#3dffa2"
+    ],
+    "STATUS_DANGER": [
+      "#ff3b3b",
+      "#ff3b3b"
+    ],
+    "STATUS_WARNING": [
+      "#f9f871",
+      "#f9f871"
+    ],
+    "BORDER_FAINT": [
+      "#222222",
+      "#222222"
+    ],
+    "BORDER_SUBTLE": [
+      "#2e2e2e",
+      "#2e2e2e"
+    ],
+    "BORDER_STRONG": [
+      "#fcee0a",
+      "#fcee0a"
+    ]
+  },
+  "rawColors": {
+    "PRIMARY_100": "#f2f2ea",
+    "PRIMARY_130": "#e9e9e1",
+    "PRIMARY_160": "#e1e1d8",
+    "PRIMARY_200": "#d6d6cc",
+    "PRIMARY_230": "#cdcdc2",
+    "PRIMARY_260": "#c4c4b9",
+    "PRIMARY_300": "#b9b9ad",
+    "PRIMARY_330": "#ababa0",
+    "PRIMARY_345": "#a4a499",
+    "PRIMARY_360": "#9d9d92",
+    "PRIMARY_400": "#8a8a80",
+    "PRIMARY_430": "#77776e",
+    "PRIMARY_460": "#64645c",
+    "PRIMARY_500": "#4a4a44",
+    "PRIMARY_530": "#363633",
+    "PRIMARY_560": "#222222",
+    "PRIMARY_600": "#0b0b0b",
+    "PRIMARY_630": "#080808",
+    "PRIMARY_645": "#070707",
+    "PRIMARY_660": "#060606",
+    "PRIMARY_700": "#050505",
+    "PRIMARY_730": "#040404",
+    "PRIMARY_760": "#040404",
+    "PRIMARY_800": "#030303",
+    "PRIMARY_830": "#020202",
+    "PRIMARY_860": "#010101",
+    "PRIMARY_900": "#000000",
+    "BRAND_100": "#fffbd1",
+    "BRAND_130": "#fffac2",
+    "BRAND_160": "#fef9b2",
+    "BRAND_200": "#fef79e",
+    "BRAND_230": "#fef68f",
+    "BRAND_260": "#fdf57f",
+    "BRAND_300": "#fdf36b",
+    "BRAND_330": "#fdf25c",
+    "BRAND_345": "#fdf255",
+    "BRAND_360": "#fdf24e",
+    "BRAND_400": "#fdf13b",
+    "BRAND_430": "#fcf02c",
+    "BRAND_460": "#fcef1d",
+    "BRAND_500": "#fcee0a",
+    "BRAND_530": "#efe209",
+    "BRAND_560": "#e2d507",
+    "BRAND_600": "#d1c505",
+    "BRAND_630": "#c4b904",
+    "BRAND_660": "#b7ac02",
+    "BRAND_700": "#a69c00",
+    "BRAND_730": "#968d00",
+    "BRAND_760": "#877e00",
+    "BRAND_800": "#726b00",
+    "BRAND_830": "#625c00",
+    "BRAND_860": "#524d00",
+    "BRAND_900": "#3d3900",
+    "BLACK": "#000000",
+    "WHITE": "#ffffff",
+    "GREEN_360": "#3dffa2",
+    "GREEN_500": "#16d982",
+    "RED_400": "#ff3b3b",
+    "RED_500": "#e8174f",
+    "YELLOW_300": "#f9f871",
+    "YELLOW_500": "#e0d020",
+    "BLUE_345": "#3df2e0",
+    "TEAL_400": "#3df2e0"
+  },
+  "background": {
+    "url": "https://raw.githubusercontent.com/SD-V2/revenge-hide-clutter/main/themes/assets/hologram-koi.gif",
+    "blur": 0,
+    "alpha": 1
+  }
+}

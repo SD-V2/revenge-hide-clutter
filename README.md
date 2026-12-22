@@ -56,3 +56,11 @@ Both themes also work in Valenced through the official **Legacy Themes** plugin:
 ```
 https://raw.githubusercontent.com/SD-V2/revenge-hide-clutter/main/themes/neon-koi.json
 ```
+
+### Hologram Koi
+
+`themes/hologram-koi.json`: two hologram koi swimming loops above a projector ring, animated, on black with acid yellow and cyan.
+
+```
+https://raw.githubusercontent.com/SD-V2/revenge-hide-clutter/main/themes/hologram-koi.json
+```
