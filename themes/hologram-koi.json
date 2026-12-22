@@ -1,7 +1,7 @@
 {
   "spec": 2,
   "name": "Hologram Koi",
-  "description": "Two hologram koi gliding a slow loop in the middle of the screen. Animated, black with acid yellow and cyan.",
+  "description": "Two hologram koi gliding a slow loop. Black, with blue buttons and neon yellow lines.",
   "authors": [
     {
       "name": "SD-V2",
@@ -118,12 +118,12 @@
       "#222222"
     ],
     "BACKGROUND_MENTIONED": [
-      "#857a0a1f",
-      "#857a0a1f"
+      "#f2e33a1f",
+      "#f2e33a1f"
     ],
     "BACKGROUND_MENTIONED_HOVER": [
-      "#857a0a2e",
-      "#857a0a2e"
+      "#f2e33a2e",
+      "#f2e33a2e"
     ],
     "BACKGROUND_MESSAGE_HIGHLIGHT": [
       "#3df2e01f",
@@ -142,8 +142,8 @@
       "#3df2e0"
     ],
     "TEXT_BRAND": [
-      "#d9cb45",
-      "#d9cb45"
+      "#f2e33a",
+      "#f2e33a"
     ],
     "TEXT_POSITIVE": [
       "#3dffa2",
@@ -198,32 +198,32 @@
       "#8a8a80"
     ],
     "BACKGROUND_ACCENT": [
-      "#857a0a",
-      "#857a0a"
+      "#1a7fb5",
+      "#1a7fb5"
     ],
     "CONTROL_BRAND_FOREGROUND": [
-      "#857a0a",
-      "#857a0a"
+      "#f2e33a",
+      "#f2e33a"
     ],
     "CONTROL_BRAND_FOREGROUND_NEW": [
-      "#857a0a",
-      "#857a0a"
+      "#f2e33a",
+      "#f2e33a"
     ],
     "BUTTON_OUTLINE_BRAND_BORDER": [
-      "#d9cb45",
-      "#d9cb45"
+      "#f2e33a",
+      "#f2e33a"
     ],
     "BUTTON_OUTLINE_BRAND_TEXT": [
-      "#d9cb45",
-      "#d9cb45"
+      "#f2e33a",
+      "#f2e33a"
     ],
     "SCROLLBAR_THIN_THUMB": [
-      "#d9cb45",
-      "#d9cb45"
+      "#f2e33a",
+      "#f2e33a"
     ],
     "SCROLLBAR_AUTO_THUMB": [
-      "#d9cb45",
-      "#d9cb45"
+      "#f2e33a",
+      "#f2e33a"
     ],
     "STATUS_POSITIVE": [
       "#3dffa2",
@@ -246,8 +246,8 @@
       "#2e2e2e"
     ],
     "BORDER_STRONG": [
-      "#d9cb45",
-      "#d9cb45"
+      "#f2e33a",
+      "#f2e33a"
     ],
     "BACKGROUND_BASE_LOWEST": [
       "#050505",
@@ -290,8 +290,8 @@
       "#050505cc"
     ],
     "BACKGROUND_BRAND": [
-      "#857a0a",
-      "#857a0a"
+      "#1a7fb5",
+      "#1a7fb5"
     ],
     "CHAT_BACKGROUND_DEFAULT": [
       "#0b0b0b",
@@ -398,8 +398,8 @@
       "#2e2e2e"
     ],
     "CONTROL_PRIMARY_BACKGROUND_DEFAULT": [
-      "#857a0a",
-      "#857a0a"
+      "#1a7fb5",
+      "#1a7fb5"
     ],
     "CONTROL_SECONDARY_BACKGROUND_DEFAULT": [
       "#141414",
@@ -414,8 +414,8 @@
       "#ecece4"
     ],
     "REDESIGN_BUTTON_PRIMARY_BACKGROUND": [
-      "#857a0a",
-      "#857a0a"
+      "#1a7fb5",
+      "#1a7fb5"
     ]
   },
   "rawColors": {
@@ -446,39 +446,39 @@
     "PRIMARY_830": "#020202",
     "PRIMARY_860": "#010101",
     "PRIMARY_900": "#000000",
-    "BRAND_100": "#fbf6c8",
-    "BRAND_130": "#f6f0b4",
-    "BRAND_160": "#f1e9a1",
-    "BRAND_200": "#eae187",
-    "BRAND_230": "#e5da73",
-    "BRAND_260": "#e0d45f",
-    "BRAND_300": "#d9cb45",
-    "BRAND_330": "#ccbf3c",
-    "BRAND_345": "#c6b938",
-    "BRAND_360": "#c0b333",
-    "BRAND_400": "#afa328",
-    "BRAND_430": "#a2961f",
-    "BRAND_460": "#968a16",
-    "BRAND_500": "#857a0a",
-    "BRAND_530": "#7d7309",
-    "BRAND_560": "#756b09",
-    "BRAND_600": "#6a6108",
-    "BRAND_630": "#625a07",
-    "BRAND_660": "#5a5207",
-    "BRAND_700": "#4f4806",
-    "BRAND_730": "#484105",
-    "BRAND_760": "#413b05",
-    "BRAND_800": "#373204",
-    "BRAND_830": "#302b03",
-    "BRAND_860": "#292503",
-    "BRAND_900": "#1f1c02",
+    "BRAND_100": "#d6ecf7",
+    "BRAND_130": "#c4e3f3",
+    "BRAND_160": "#b2daef",
+    "BRAND_200": "#9bcee9",
+    "BRAND_230": "#89c5e5",
+    "BRAND_260": "#77bce1",
+    "BRAND_300": "#5fb0db",
+    "BRAND_330": "#55a9d5",
+    "BRAND_345": "#4fa5d2",
+    "BRAND_360": "#4aa1d0",
+    "BRAND_400": "#3d98c8",
+    "BRAND_430": "#3290c2",
+    "BRAND_460": "#2889bd",
+    "BRAND_500": "#1a7fb5",
+    "BRAND_530": "#1877aa",
+    "BRAND_560": "#166f9f",
+    "BRAND_600": "#146590",
+    "BRAND_630": "#125d85",
+    "BRAND_660": "#10557a",
+    "BRAND_700": "#0e4a6b",
+    "BRAND_730": "#0d4361",
+    "BRAND_760": "#0b3c56",
+    "BRAND_800": "#093249",
+    "BRAND_830": "#082b3e",
+    "BRAND_860": "#062434",
+    "BRAND_900": "#041a26",
     "BLACK": "#000000",
     "WHITE": "#ffffff",
     "GREEN_360": "#3dffa2",
     "GREEN_500": "#16d982",
     "RED_400": "#ff3b3b",
     "RED_500": "#e8174f",
-    "YELLOW_300": "#f9f871",
+    "YELLOW_300": "#f2e33a",
     "YELLOW_500": "#e0d020",
     "BLUE_345": "#3df2e0",
     "TEAL_400": "#3df2e0"
