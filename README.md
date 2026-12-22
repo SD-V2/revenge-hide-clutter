@@ -48,3 +48,11 @@ If the background shows but doesn't move, your Discord build doesn't play animat
 ### Valenced
 
 Both themes also work in Valenced through the official **Legacy Themes** plugin: open it, paste a theme address, and tap **Import theme**.
+
+### Neon Koi
+
+`themes/neon-koi.json`: two neon koi, pink and cyan, circling over rippling water, animated, with the Cyberpunk Neon colors.
+
+```
+https://raw.githubusercontent.com/SD-V2/revenge-hide-clutter/main/themes/neon-koi.json
+```
